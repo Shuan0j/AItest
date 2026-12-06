@@ -1,0 +1,30 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Python：目前的檔案",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${file}",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Python：RAG 問答",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/rag.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "args": ["${input:ragQuestion}"]
+    }
+  ],
+  "inputs": [
+    {
+      "id": "ragQuestion",
+      "type": "promptString",
+      "description": "輸入要問文件的問題",
+      "default": "山雀工坊的咖啡機報修要填哪些資料？"
+    }
+  ]
+}
